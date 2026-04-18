@@ -1,0 +1,22 @@
+// manifest.json
+{
+  "name": "Protocolo Corrêa - Avaliação Acessibilidade",
+  "short_name": "Corrêa Acess",
+  "description": "Avaliação de acessibilidade em espaços de recreação escolar",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#1a5f7a",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAAsTAAALEwEAmpwYAAABIElEQVR4nO2aMQ6AIAxF+7h4Dy/j4h2MtxhjiG2hUNpCiL8JSV/a+l6hQMxms9lsNpvNZrPZbDabzWaz2Ww2m+3r7AlA3gXQHwF0ARi8AEQvANkLQPQCkLkAZC8A0QtA5gKQvQBELwDZC0D0ApC5AEQvANkLQPQCAHwAkA8A8gEAPgDIBwD4ACAfAOADgHwAgA8A8gEAPgDIBwD4ACAfAOADgHwAgA8A8gEAPgDIBwD4ACAfAOADgHwAgA8A8gEAPgDIBwD4ACAfAOADgHwAgA8A8gEAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMBwAA//8DAL6bHdP4NQ3oAAAAAElFTkSuQmCC",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAsTAAALEwEAmpwYAAABIklEQVR4nO3aMQ6AIAxF+7h4Dy/j4h2MtxhjiG2hUNpCiL8JSV/a+l6hQMxms9lsNpvNZrPZbDabzWaz2Ww2m+3r7AlA3gXQHwF0ARi8AEQvANkLQPQCkLkAZC8A0QtA5gKQvQBELwDZC0D0ApC5AEQvANkLQPQCAHwAkA8A8gEAPgDIBwD4ACAfAOADgHwAgA8A8gEAPgDIBwD4ACAfAOADgHwAgA8A8gEAPgDIBwD4ACAfAOADgHwAgA8A8gEAPgDIBwD4ACAfAOADgHwAgA8A8gEAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMB8B8AMwHwHwAzAfAfADMBwAA//8DAL6bHdP4NQ3oAAAAAElFTkSuQmCC",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ]
+}
